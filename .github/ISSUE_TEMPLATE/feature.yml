@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a change to this project.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe where the current behaviour gets in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+      description: Give an example of how you would use it and what a successful result looks like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: What have you tried so far?
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility
+      description: For interface changes, how should this work with a keyboard or screen reader?
